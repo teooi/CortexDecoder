@@ -1,7 +1,7 @@
 <h1 align="center">CortexDecoder: fMRI-to-Image Reconstruction from Cortical Flatmaps</h1>
 
 <p align="center">
-  <a href="https://www.biorxiv.org/content/10.64898/2026.10.09.757766v1"><img src="https://img.shields.io/badge/Paper-bioRxiv-b31b1b.svg" height="22px"></a>
+  <a href="https://www.biorxiv.org/content/10.64898/2026.10.09.757766v3"><img src="https://img.shields.io/badge/Paper-bioRxiv-b31b1b.svg" height="22px"></a>
   <a href="https://huggingface.co/teooi/cortexdecoder"><img src="https://huggingface.co/datasets/huggingface/badges/resolve/main/model-on-hf-md-dark.svg" height="22px"></a>
   <a href="https://huggingface.co/datasets/teooi/cortexdecoder-nsd-flatmaps"><img src="https://huggingface.co/datasets/huggingface/badges/resolve/main/dataset-on-hf-md-dark.svg" height="22px"></a>
   <a href="https://opensource.org/licenses/MIT"><img src="https://img.shields.io/badge/License-MIT-blue.svg" height="22px"></a>
