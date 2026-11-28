@@ -1,4 +1,4 @@
-<h1 align="center">CortexDecoder: fMRI-to-Image Reconstruction from Cortical Flatmaps</h1>
+<h1 align="center">CortexDecoder: Efficient fMRI-to-Image Reconstruction from Cortical Flatmaps</h1>
 
 <p align="center">
   <a href="https://www.biorxiv.org/content/10.64898/2026.10.09.757766v3"><img src="https://img.shields.io/badge/Paper-bioRxiv-b31b1b.svg" height="22px"></a>
@@ -62,7 +62,7 @@ The code and model weights are MIT-licensed. The flatmap dataset follows the [NS
 
 ```bibtex
 @article{imototar2026cortexdecoder,
-  title   = {CortexDecoder: fMRI-to-image Reconstruction from Cortical Flatmaps},
+  title   = {CortexDecoder: Efficient fMRI-to-image Reconstruction from Cortical Flatmaps},
   author  = {Imoto-Tar, Teo and Fung, Maxwell and Gurha, Arnav},
   journal = {bioRxiv},
   year    = {2026},
